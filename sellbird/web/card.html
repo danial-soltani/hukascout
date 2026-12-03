@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sellbird</title>
+<title>HukaScout</title>
 <!--
   One small page for every Sellbird card in an agent's chat (the MCP Apps
   standard). The host sends the tool's result; the card shows it and links
@@ -135,7 +135,7 @@ button:disabled { opacity: .55; cursor: default; }
 </style>
 </head>
 <body>
-<div class="card" id="card" aria-live="polite"><p class="empty">Loading Sellbird...</p></div>
+<div class="card" id="card" aria-live="polite"><p class="empty">Loading HukaScout...</p></div>
 <script>
 (function () {
   'use strict';
@@ -413,7 +413,7 @@ button:disabled { opacity: .55; cursor: default; }
     if (firstRender) { card.classList.add('in'); firstRender = false; }
     var hd = el('div', 'hd');
     hd.appendChild(mark());
-    hd.appendChild(el('h1', '', data.title || 'Sellbird'));
+    hd.appendChild(el('h1', '', data.title || 'HukaScout'));
     if (data.count) hd.appendChild(el('span', 'count', data.count));
     if (data.only_you) {   // every row here is a decision only the person makes
       var you = el('span', 'you hd-you');

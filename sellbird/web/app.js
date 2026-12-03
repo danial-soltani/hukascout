@@ -664,7 +664,7 @@ function showTab(id, opts) {
   // The tab's title follows the page (a stat page sets its own once it loads).
   const pageHead = document.querySelector('#' + id + ' .section-head h1');
   const pageName = pageHead ? pageHead.textContent.trim() : '';
-  document.title = id === 'today' || !pageName ? 'Sellbird' : pageName + ' · Sellbird';
+  document.title = id === 'today' || !pageName ? 'HukaScout' : pageName + ' · HukaScout';
   if (!opts.fromHash) {
     const frag = '#' + (id === 'person' && _personId ? 'person/' + encodeURIComponent(_personId)
                         : id === 'stat' ? 'stat/' + _statKey : id);
@@ -1824,7 +1824,7 @@ async function loadSellbirdStatus() {
 
   headerDot.className = 'status-dot ' + (running ? 'running' : 'stopped');
   headerText.textContent = running ? 'Running' : 'Stopped';
-  document.getElementById('header-status').title = running ? 'Sellbird is running. Open the engine controls.' : 'Sellbird is stopped. Open the engine controls.';
+  document.getElementById('header-status').title = running ? 'HukaScout is running. Open the engine controls.' : 'HukaScout is stopped. Open the engine controls.';
   document.getElementById('control-dot').className = 'dot ' + (running ? 'running' : 'stopped');
   const label = document.getElementById('control-label');
   label.className = 'label ' + (running ? 'running' : 'stopped');
@@ -1847,7 +1847,7 @@ async function startSellbird() {
   const btn = document.getElementById('btn-start');
   btn.disabled = true;
   const data = await api('/api/sellbird/start', {method: 'POST'});
-  if (data && data.success) showToast('Sellbird started.', 'success');
+  if (data && data.success) showToast('HukaScout started.', 'success');
   else showToast((data && data.message) || 'Failed to start.', 'error');
   btn.disabled = false;
   loadSellbirdStatus();
@@ -1857,7 +1857,7 @@ async function stopSellbird() {
   const btn = document.getElementById('btn-stop');
   btn.disabled = true;
   const data = await api('/api/sellbird/stop', {method: 'POST'});
-  if (data && data.success) showToast('Sellbird stopped.', 'success');
+  if (data && data.success) showToast('HukaScout stopped.', 'success');
   else showToast((data && data.message) || 'Failed to stop.', 'error');
   btn.disabled = false;
   loadSellbirdStatus();

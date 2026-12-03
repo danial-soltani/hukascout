@@ -1,3 +1,20 @@
+# HukaScout — by HUKARY Team
+
+**Discover. Connect. Grow.**
+
+An independent, open-source distribution of [Sellbird](https://github.com/ethanplusai/sellbird), focused on mobile access and self-hosted lead discovery, sales intelligence and outreach. The underlying engine and its safety controls are inherited from Sellbird v0.5.0. This is not an official Sellbird release.
+
+- Web dashboard: existing responsive Sellbird interface with HukaScout branding.
+- Android: companion launcher source in [android/](android/README.md); the original engine runs separately on a trusted Linux/macOS host. An APK is not bundled with this source checkout.
+- Upstream installation and CLI commands are retained for compatibility (including `sellbird`).
+- License: AGPL-3.0-only. See [LICENSE](LICENSE) and [NOTICE](NOTICE). All upstream authorship and copyright notices are retained.
+
+HukaScout changes dated 2026-12-03: presentation branding, companion Android launcher and build instructions. Runtime acceptance and APK verification are pending; no production readiness claim is made.
+
+---
+
+## Original Sellbird documentation
+
 <p align="center">
   <a href="https://sellbird.ai">
     <picture>
